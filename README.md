@@ -1,5 +1,7 @@
 # Potshot
 
+![Potshot](banner.png)
+
 A singleplayer first-person roguelike with guns built from parts. Windows, still in development. Called Kitbash up to version 0.7.2.
 
 **[Download the newest version](https://github.com/alexk0918/potshot-builds/releases/latest)** (the .zip file)
